@@ -1,0 +1,182 @@
+Technical Documentation: Career Companion Hub
+1. Project Overview
+Career Companion Hub is an AI-powered career assistant for job aspirants, integrating learning, application tracking, resume building, and goal management. The platform leverages AI recommendations, interactive resources, and automation to provide a personalized career growth experience.
+
+2. Objectives
+Provide personalized learning recommendations based on JD and skills.
+
+
+Enable resume, certification, and LinkedIn guidance using AI insights.
+
+
+Track job applications and suggest next steps dynamically.
+
+
+Support focused learning with gamified “Forest Mode” and goal tracking.
+
+
+Integrate interactive chatbots for real-time guidance and scheduling.
+
+
+
+3. Features
+Module
+Functionality
+Tools / Technology
+Search & Recommendations
+Job/JD-based recommendations for learning, projects, videos
+Azure AI Foundry (semantic search), Power Apps
+Video Learning & Chat
+Recommended videos with AI-powered chat for doubt clarification
+Power Virtual Agent, Azure AI Foundry
+Learning Resources
+Coding tutorials, quizzes, GitHub projects
+Azure AI Foundry, GitHub API, Power Apps gallery
+Saved History
+Track viewed content, completed modules
+Dataverse
+Certifications & Resume
+Suggest certifications; AI-assisted resume feedback
+Microsoft Copilot, Power Apps, Azure AI Foundry, Graph API
+Notifications & Reminders
+Goal reminders, motivation alerts
+Power Automate, M365 notifications
+Forest Mode
+Focus timer, productivity gamification
+Power Apps timer, Power Automate
+Goal Setting & Schedule
+AI-generated daily/weekly/monthly/yearly schedule
+Azure AI Foundry Agent, Power Apps dashboards
+Visualizations
+Progress dashboards for learning & job applications
+Power BI Embedded
+Job Application Tracker
+Track applied jobs, statuses, actionable next steps
+Power Apps Model-driven app, Dataverse, Jira integration
+LinkedIn Post Creation
+AI-generated LinkedIn posts after applications
+Copilot + Power Automate + Graph API
+Chatbot
+AI-powered assistant for scheduling, queries, motivation
+Power Virtual Agent, Azure AI Foundry
+
+
+4. Technical Architecture
+Frontend:
+Power Apps (Canvas & Model-driven)
+
+
+Embedded videos, quizzes, Forest Mode UI
+
+
+Backend & AI:
+Azure AI Foundry for semantic search, recommendation engine, and LLM-powered chat
+
+
+Microsoft Copilot for resume and content generation
+
+
+Power Virtual Agent integrated with AI Foundry
+
+
+Data Storage & Integration:
+Dataverse for user profiles, progress, history, and goals
+
+
+GitHub API for public projects
+
+
+Microsoft Graph API for LinkedIn & M365 integration
+
+
+OAuth 2.0 for secure authentication
+
+
+Automation & Workflow:
+Power Automate for notifications, reminders, and process automation
+
+
+Jira integration for task & application tracking
+
+
+Visualization & Reporting:
+Power BI embedded dashboards for user progress, job tracker, and focus analytics
+
+
+
+5. Implementation Steps
+User Authentication: OAuth login via M365.
+
+
+JD Upload / Skill Input: Analyze using Azure AI Foundry to suggest learning paths.
+
+
+Search & Recommendations: Dynamic content feed for videos, tutorials, GitHub projects.
+
+
+Video Learning & Quizzes: Interactive learning with AI assistance for doubts.
+
+
+Resume & Certifications: AI Copilot suggestions, integrated feedback based on JD.
+
+
+Goal Setting & Forest Mode: Gamified productivity with reminders and dashboards.
+
+
+Job Application Tracker: Store applications, suggest next actions via Jira integration.
+
+
+LinkedIn Content Generation: AI generates post drafts after applying.
+
+
+Analytics & Reporting: Power BI dashboards show progress, focus time, applications.
+
+
+
+6. Agile / DevOps Integration
+ALM: Track app lifecycle using Jira & Azure DevOps.
+
+
+Methodology: Scrum-based sprints for incremental feature deployment.
+
+
+CI/CD: Power Platform pipelines for automatic deployment & testing.
+
+
+
+7. Security & Compliance
+OAuth 2.0 authentication for secure login.
+
+
+Dataverse role-based access control.
+
+
+Microsoft Graph permissions scoped for LinkedIn and M365 interactions.
+
+
+Data encrypted in transit and at rest.
+
+
+
+8. Tools & Technology Stack
+Power Platform: Canvas Apps, Model-driven Apps, Power Automate, Power BI
+
+
+AI/ML: Azure AI Foundry, Microsoft Copilot, Power Virtual Agent
+
+
+Integration: Microsoft Graph API, GitHub API, Jira, M365
+
+
+Authentication & Security: OAuth 2.0, Dataverse RBAC
+
+
+Collaboration & ALM: Jira, Azure DevOps, Agile/Scrum
+
+
+
+9. Conclusion
+Career Companion Hub delivers a holistic, AI-powered career growth ecosystem, combining learning, productivity, job tracking, and professional content creation in one platform. Its dynamic recommendations and intelligent automation empower job aspirants to learn faster, apply strategically, and achieve their career goals efficiently.
+
+
+
