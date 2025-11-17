@@ -1,0 +1,22 @@
+/azure-realtime-project
+  /adf
+    adf-pipeline-raw.json
+    arm-template.json
+  /databricks
+    notebooks/
+    jobs.json
+  /streaming
+    streaming_app.py
+    checkpoint_config.md
+  /sql
+    materialized_views.sql
+  /devops
+    pipeline.yml
+    bicep/
+  /powerbi
+    dashboard_screenshots/
+    pbix_notes.md
+  /screenshots
+  /demo
+  /data_samples
+  README.md
